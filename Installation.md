@@ -1,5 +1,9 @@
 # Installation
 
+Complete guide to install and configure @arcaelas/whatsapp in your project.
+
+---
+
 ## Requirements
 
 - **Node.js** 18 or higher
@@ -8,29 +12,28 @@
 
 ---
 
-## Package installation
+## Package Installation
+
+Choose your preferred package manager:
 
 **Using npm:**
-
 ```bash
 npm install @arcaelas/whatsapp
 ```
 
 **Using yarn:**
-
 ```bash
 yarn add @arcaelas/whatsapp
 ```
 
 **Using pnpm:**
-
 ```bash
 pnpm add @arcaelas/whatsapp
 ```
 
 ---
 
-## TypeScript configuration
+## TypeScript Configuration
 
 The library is written in TypeScript and provides complete types. Make sure you have a compatible configuration:
 
@@ -49,7 +52,7 @@ The library is written in TypeScript and provides complete types. Make sure you 
 
 ---
 
-## File structure
+## File Structure
 
 When using `FileEngine` (default), the library creates the following structure:
 
@@ -70,16 +73,22 @@ When using `FileEngine` (default), the library creates the following structure:
             content           # Binary content (media)
 ```
 
-**Note:** The `@` characters in JIDs are replaced with `_at_` in directory names.
+**Note on ID normalization:**
+The `@` characters in JIDs are replaced with `_at_` in directory names.
 Example: `5491112345678@s.whatsapp.net` → `5491112345678_at_s.whatsapp.net`
 
-**Tip:** Add `.baileys/` to your `.gitignore` to avoid uploading credentials to the repository.
+**Important:**
+Add `.baileys/` to your `.gitignore` to avoid uploading credentials to the repository:
+
+```bash
+echo ".baileys/" >> .gitignore
+```
 
 ---
 
-## Verify installation
+## Verify Installation
 
-Create a test file:
+Create a test file to verify everything works:
 
 ```typescript
 import { WhatsApp, FileEngine } from "@arcaelas/whatsapp";
@@ -106,7 +115,7 @@ If you see the success message, the installation is complete.
 
 ---
 
-## Common issues
+## Common Issues
 
 ### Error: Cannot find module 'baileys'
 
@@ -120,20 +129,36 @@ npm install baileys
 
 Install system dependencies:
 
+**Debian/Ubuntu:**
 ```bash
-# Debian/Ubuntu
 sudo apt-get install libffi-dev
+```
 
-# CentOS/RHEL
+**CentOS/RHEL:**
+```bash
 sudo yum install libffi-devel
 ```
 
 ### Error: ENOENT .baileys/default
 
-The directory is created automatically on first connection. If it persists, check write permissions.
+The directory is created automatically on first connection. If it persists, check write permissions:
+
+```bash
+chmod 755 .
+```
 
 ---
 
-## Next step
+## Next Step
 
-Continue with [[Getting Started]] to create your first bot.
+Now that you have installed the library, learn how to create your first bot:
+
+→ [[Getting Started]]
+
+---
+
+## Navigation
+
+- [[Home]] - Back to home
+- [[Getting Started]] - Create your first bot
+- [[Basic Bot Example]] - Simple example

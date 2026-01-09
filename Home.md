@@ -4,8 +4,7 @@
 > Based on Baileys | Full typing | Flexible persistence engine | Easy to use
 
 [![npm version](https://img.shields.io/npm/v/@arcaelas/whatsapp.svg)](https://www.npmjs.com/package/@arcaelas/whatsapp)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-blue.svg)](https://www.typescriptlang.org/)
-[![License](https://img.shields.io/npm/l/@arcaelas/whatsapp.svg)](https://github.com/arcaelas/whatsapp)
+[![GitHub](https://img.shields.io/github/stars/arcaelas/whatsapp?style=social)](https://github.com/arcaelas/whatsapp)
 
 ---
 
@@ -139,21 +138,33 @@ const wa = new WhatsApp({
 
 ---
 
-## Documentation
+## Navigation
 
+**Getting Started**
 - [[Installation]] - Detailed installation instructions
-- [[Getting Started]] - Step by step tutorial
-- [[API Reference]] - Complete API documentation
-- [[Examples]] - Practical examples
+- [[Getting Started]] - Step by step tutorial to create your first bot
+
+**Examples**
+- [[Basic Bot Example]] - Simple bot that responds to messages
+- [[Command Bot Example]] - Bot with command system
+- [[Media Handling Example]] - Working with images and videos
+- [[Polls Example]] - Creating and handling polls
+- [[Groups Example]] - Managing WhatsApp groups
+
+**API Reference**
+- [[WhatsApp API]] - Main class and configuration
+- [[Message API]] - Message types and methods
+- [[Chat API]] - Chat management
+- [[Contact API]] - Contact operations
+- [[Events API]] - Event system
+- [[Engine API]] - Persistence engine interface
 
 ---
 
-## Resources
+## Links
 
-- [npm Package](https://www.npmjs.com/package/@arcaelas/whatsapp)
 - [GitHub Repository](https://github.com/arcaelas/whatsapp)
-- [Documentation Site](https://arcaelas.github.io/whatsapp/)
-
----
+- [npm Package](https://www.npmjs.com/package/@arcaelas/whatsapp)
+- [Documentation Website](https://arcaelas.github.io/whatsapp/)
 
 **Developed by [Arcaelas Insiders](https://github.com/arcaelas)**

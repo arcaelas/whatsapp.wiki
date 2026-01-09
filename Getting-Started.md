@@ -4,7 +4,7 @@ This tutorial will guide you step by step to create your first WhatsApp bot.
 
 ---
 
-## 1. Create the project
+## 1. Create the Project
 
 ```bash
 mkdir my-whatsapp-bot
@@ -15,7 +15,7 @@ npm install @arcaelas/whatsapp typescript tsx
 
 ---
 
-## 2. Basic structure
+## 2. Basic Structure
 
 Create the main file:
 
@@ -67,7 +67,7 @@ npx tsx index.ts
 
 ---
 
-## 4. Listen to messages
+## 4. Listen to Messages
 
 Add a listener for incoming messages:
 
@@ -130,7 +130,7 @@ main().catch(console.error);
 
 ---
 
-## 5. Connection with pairing code
+## 5. Connection with Pairing Code
 
 If you prefer not to scan QR, use the phone number:
 
@@ -150,7 +150,7 @@ await wa.pair(async (data) => {
 
 ---
 
-## 6. Handle different message types
+## 6. Handle Different Message Types
 
 ```typescript
 wa.event.on("message:created", async (msg) => {
@@ -203,7 +203,7 @@ wa.event.on("message:created", async (msg) => {
 
 ---
 
-## 7. Send messages
+## 7. Send Messages
 
 ```typescript
 const cid = "5491198765432@s.whatsapp.net";
@@ -245,7 +245,7 @@ await wa.Message.poll(cid, {
 
 ---
 
-## 8. React to messages
+## 8. React to Messages
 
 ```typescript
 wa.event.on("message:created", async (msg) => {
@@ -270,7 +270,7 @@ wa.event.on("message:created", async (msg) => {
 
 ---
 
-## 9. Mark chat as read
+## 9. Mark Chat as Read
 
 ```typescript
 wa.event.on("message:created", async (msg) => {
@@ -281,13 +281,19 @@ wa.event.on("message:created", async (msg) => {
 
 ---
 
-## Next step
+## Next Step
 
 Now that you have a basic bot running, explore the detailed documentation:
 
-- [[API Reference]] - Complete API documentation
-- [[Examples]] - Advanced examples and patterns
+- [[WhatsApp API]] - Configuration and events
+- [[Chat API]] - Conversation management
+- [[Message API]] - Message types
+- [[Basic Bot Example]] - Recommended patterns
 
 ---
 
-**Back to [[Home]]**
+## Navigation
+
+- [[Home]] - Back to home
+- [[Installation]] - Installation guide
+- [[Basic Bot Example]] - Complete example
